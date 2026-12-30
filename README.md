@@ -15,8 +15,8 @@ To render the archive files you will first need to download the "Twitch Download
 Twitch Downloader: https://github.com/lay295/TwitchDownloader
 
 # Additional Links
-Discord post: https://discord.com/channels/574720535888396288/1374519219324190841
-Main Archive Repository: https://github.com/NeuroSama-Twitch-Chat-Archiver/Neuro-Sama-Twitch-Chat-Archive/
-Speadsheet: https://docs.google.com/spreadsheets/d/1ulfDwaLkTsaAgHOL5DghGaEqgYAtXo_aWyVkcdxvsNg/edit?gid=0#gid=0
-YouTube Vod Acount: https://www.youtube.com/channel/UCoD73Ua1IrUS8Y0Is8igQKw 
-Dailymotion Acount: https://www.dailymotion.com/neurosamatwitchchatarchiver
+- Discord post: https://discord.com/channels/574720535888396288/1374519219324190841
+- Main Archive Repository: https://github.com/NeuroSama-Twitch-Chat-Archiver/Neuro-Sama-Twitch-Chat-Archive/
+- Speadsheet: https://docs.google.com/spreadsheets/d/1ulfDwaLkTsaAgHOL5DghGaEqgYAtXo_aWyVkcdxvsNg/edit?gid=0#gid=0
+- YouTube Vod Acount: https://www.youtube.com/channel/UCoD73Ua1IrUS8Y0Is8igQKw 
+- Dailymotion Acount: https://www.dailymotion.com/neurosamatwitchchatarchiver
