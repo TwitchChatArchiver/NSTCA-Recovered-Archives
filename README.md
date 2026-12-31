@@ -7,10 +7,10 @@ The reason for the separation of the repositories is because these recovered arc
 - All dates are formatted in YY/MM/DD.
 - All files are approximations of the originals meaning some data has been lost to time.
 - The stream dates, titles, and start/end times were taken from TwitchTraker's archived database (https://twitchtracker.com/vedal987/streams). TwitchTraker doesn't precisely record stream end times, so all archive durations have been extended by five minutes to account for this.
-- The files provided by this repository are archives that have been translated into a format that the aplication "Twitch Downloader" can render.
+- The files provided by this repository are archives that have been translated into a format that the application "Twitch Downloader" can render.
 
 # How To Render Twitch Chat
-To render the archive files you will first need to download the "Twitch Downloader" aplication rendering feature.
+To render the archive files you will first need to download the "Twitch Downloader" application rendering feature.
 
 Twitch Downloader: https://github.com/lay295/TwitchDownloader
 
